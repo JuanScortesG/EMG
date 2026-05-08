@@ -1,0 +1,2 @@
+fecha,id_paciente,nombre,terapeuta,notas,nivel,reps_completadas,meta_reps,angulo_max_deg,emg_max_pct,tiempo_en_zona_s,puntaje,archivo_muestras
+2026-04-06T21:46:53,110011,JOSE,JUAN,DOLOR DE RODILLA,Nivel 1 - Basico,0,8,69.86,62.64,0.46,0,muestras_110011_20260406_214653.csv
